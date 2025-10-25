@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botón Instagram - Éxito y Emprendimiento</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ESTILOS PARA EL BOTÓN DE INSTAGRAM */
+        .instagram-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #405DE6, #5851DB, #833AB4, #C13584, #E1306C, #FD1D1D);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        
+        .instagram-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(225, 48, 108, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(225, 48, 108, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(225, 48, 108, 0);
+            }
+        }
+        
+        /* Estilos de ejemplo para la página */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 0;
+            background-color: #2c3e50;
+            color: white;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- BOTÓN DE INSTAGRAM - PEGA ESTE CÓDIGO AL INICIO DE TU PÁGINA -->
+    <button class="instagram-btn" id="instagramBtn">
+        <i class="fab fa-instagram"></i>
+    </button>
+    
+    <!-- CONTENIDO DE EJEMPLO DE TU PÁGINA -->
+    <header>
+        <div class="container">
+            <h1>Éxito y Emprendimiento</h1>
+            <p>Transformando ideas en negocios exitosos</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="main-content">
+            <h2>Bienvenido a mi página</h2>
+            <p>Contenido sobre emprendimiento y éxito...</p>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; Desde 2018 con esta página, enseñando a emprender y lograr el éxito</p>
+        </div>
+    </footer>
+
+    <script>
+        // CÓDIGO JAVASCRIPT - PEGA ESTO EN TU ARCHIVO SCRIPT
+        document.addEventListener('DOMContentLoaded', function() {
+            // Reemplaza con tu enlace de Instagram
+            const instagramLink = "https://www.instagram.com/prifin_10sesbastian?igsh=MXgybHBkdmxvNzhtZQ%3D%3D&utm_source=qr";
+            
+            const instagramBtn = document.getElementById('instagramBtn');
+            
+            instagramBtn.addEventListener('click', function() {
+                window.open(instagramLink, '_blank');
+            });
+            
+            // Opcional: Mostrar mensaje al pasar el cursor
+            instagramBtn.addEventListener('mouseenter', function() {
+                this.title = "Sígueme en Instagram";
+            });
+        });
+    </script>
+</body>
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #2c3e50;
+            color: white;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .about-page {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .profile-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .profile-image {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+        
+        .profile-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .profile-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #7f8c8d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .back-btn:hover {
+            background-color: #636e72;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .profile-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Página principal -->
+    <div id="home-page">
+        <header>
+            <div class="container">
+                <h1>Mi Sitio Web</h1>
+                <p>Bienvenido a mi espacio en línea</p>
+            </div>
+        </header>
+        
+        <div class="container">
+            <div class="main-content">
+                <h2>Conoce más sobre mí</h2>
+                <p>Haz clic en el botón para ver mi información </p>
+                <a href="#about" class="btn">Acerca de mi</a>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <p>&copy; Desde 2018 con esta página, enseñando a emprender y lograr el éxito</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Página de información personal (oculta inicialmente) -->
+    <div id="about-page" style="display: none;">
+        <header>
+            <div class="container">
+                <h1>Sobre Mí</h1>
+                <p>Conoce más sobre mis ideas  y experiencia</p>
+            </div>
+        </header>
+        
+        <div class="container">
+            <div class="about-page">
+                <div class="profile-container">
+                    <div class="profile-image">
+                        <!-- Reemplaza "tu-imagen.jpg" con la ruta de tu imagen -->
+                        <img src="CARLOSFOTO.jpg" alt="Mi foto">
+                    </div>
+                    <div class="profile-info">
+                        <h2>Carlos Axel Vargas Moreno</h2>
+                        <p><strong>Profesión:</strong>Ingeniero en Ofimática</p>
+                        <p><strong>Ubicación:</strong> Tzintzingareo Municipio de Irimbo</p>
+                        <p><strong>Correo:</strong> vargasmorenocarlosaxel181@gmail.com</p>
+                        
+                        <h3>Acerca de mí</h3>
+                        <p>Mi Nombre es Carlos Axel Vargas Moreno, tengo 16 años y a mi corta edad logré tener 5 negogocios, gracias a mi ayuda de is padres y mi disciplina</p>
+                        
+                        <h3>Habilidades</h3>
+                        <ul>
+                            <li>INGENIERO EN OFIMÁTICA</li>
+                            <li>CREADOR DE CONTENIDO</li>
+                            <li>DESARROLLADOR DE PROGRAMAS</li>
+                            <li>EXPERTO EN NEGOCIOS</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <a href="#home" class="back-btn">Volver a la página principal</a>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <p>&copy; Proximamente en 2026, aprenderás a crear tus propios productos dígitales</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        // Navegación entre páginas
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mostrar página de inicio por defecto
+            showPage('home-page');
+            
+            // Manejar clics en enlaces
+            document.querySelectorAll('a[href^="#"]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    showPage(targetId + '-page');
+                });
+            });
+            
+            function showPage(pageId) {
+                // Ocultar todas las páginas
+                document.querySelectorAll('[id$="-page"]').forEach(page => {
+                    page.style.display = 'none';
+                });
+                
+                // Mostrar la página seleccionada
+                document.getElementById(pageId).style.display = 'block';
+                
+                // Desplazar hacia arriba
+                window.scrollTo(0, 0);
+            }
+        });
+    </script>
+</body>
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emprendimiento y Éxito</title>
+    <link rel="stylesheet" href="estilorevista.css">
+</head>
+<body>
+    <!-- Encabezado con botones -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Éxito Emprendedor con el Ing. Vargas Moreno Carlos Axel</h1>
+            </div>
+            <div class="buttons">
+                <button id="btn-contacto">Contacto</button>
+                <button id="btn-curso">Curso Premium</button>
+                <button id="btn-menu">Menú</button>
+                <button id="btn-creador">Sobre el Creador</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menú desplegable -->
+    <div id="menu-desplegable" class="menu-oculto">
+        <ul>
+            <li><button id="btn-salir">Salir de la página</button></li>
+            <li><button id="btn-reportar">Reportar página</button></li>
+            <li><button id="btn-ayuda">Solicitar ayuda</button></li>
+        </ul>
+    </div>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección 1: Introducción -->
+        <section id="seccion1" class="seccion">
+            <div class="contenido-seccion">
+                <h2>El Camino hacia el Éxito Empresarial</h2>
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Emprendimiento">
+                <p>Descubre las claves para transformar tus ideas en negocios exitosos. El emprendimiento no es solo una carrera, es un estilo de vida que requiere dedicación, estrategia y mentalidad de crecimiento.</p>
+                <p>En esta página encontrarás información valiosa, recursos y herramientas para impulsar tu camino empresarial. <a href="https://www.entrepreneur.com/" target="_blank">Aprende más sobre emprendimiento</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 2: Mentalidad del Emprendedor -->
+        <section id="seccion2" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Mentalidad del Emprendedor Exitoso</h2>
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Mentalidad emprendedora">
+                <p>La mentalidad es el factor más importante para el éxito empresarial. Los emprendedores exitosos comparten características como resiliencia, adaptabilidad y una constante búsqueda de aprendizaje.</p>
+                <p>Desarrolla una mentalidad de crecimiento que te permita ver oportunidades donde otros ven obstáculos. <a href="https://www.mindsetworks.com/science/" target="_blank">Descubre cómo desarrollar la mentalidad correcta</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 3: Planificación Estratégica -->
+        <section id="seccion3" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Planificación Estratégica para Emprendedores</h2>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Planificación estratégica">
+                <p>Un plan de negocios sólido es la base de cualquier emprendimiento exitoso. Aprende a definir tu propuesta de valor, identificar tu mercado objetivo y establecer metas realistas.</p>
+                <p>La planificación adecuada te ayudará a anticipar desafíos y aprovechar oportunidades. <a href="https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan" target="_blank">Guía para crear tu plan de negocios</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 4: Finanzas para Emprendedores -->
+        <section id="seccion4" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Gestión Financiera para el Éxito</h2>
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Finanzas para emprendedores">
+                <p>El manejo adecuado de las finanzas es crucial para la supervivencia y crecimiento de cualquier negocio. Aprende sobre presupuestos, flujo de caja, financiamiento y estrategias de inversión.</p>
+                <p>Domina los conceptos financieros que te permitirán tomar decisiones informadas. <a href="https://www.investopedia.com/financial-edge/0910/6-basic-financial-ratios-and-what-they-tell-you.aspx" target="_blank">Conoce los ratios financieros esenciales</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 5: Marketing Digital -->
+        <section id="seccion5" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Marketing Digital para Emprendedores</h2>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Marketing digital">
+                <p>En la era digital, el marketing online es esencial para llegar a tu audiencia. Descubre estrategias efectivas de redes sociales, SEO, email marketing y publicidad digital.</p>
+                <p>Aprovecha las herramientas digitales para posicionar tu marca y conectar con clientes potenciales. <a href="https://blog.hubspot.com/marketing" target="_blank">Explora las últimas tendencias en marketing digital</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 6: Ventas y Negociación -->
+        <section id="seccion6" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Técnicas de Ventas y Negociación</h2>
+                <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Ventas y negociación">
+                <p>Las habilidades de venta y negociación son fundamentales para cualquier emprendedor. Aprende a comunicar el valor de tu producto, manejar objeciones y cerrar acuerdos beneficiosos.</p>
+                <p>Desarrolla tu capacidad de persuasión y construye relaciones comerciales duraderas. <a href="https://www.inc.com/guides/sales-skills.html" target="_blank">Mejora tus habilidades de venta</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 7: Liderazgo y Equipo -->
+        <section id="seccion7" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Liderazgo y Construcción de Equipos</h2>
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Liderazgo y equipos">
+                <p>Un emprendedor exitoso sabe rodearse de personas talentosas y motivarlas hacia un objetivo común. Descubre cómo reclutar, desarrollar y retener al mejor talento para tu empresa.</p>
+                <p>El liderazgo efectivo multiplica tu capacidad de impacto y crecimiento. <a href="https://hbr.org/topic/leadership" target="_blank">Aprende sobre estilos de liderazgo</a>.</p>
+            </div>
+        </section>
+
+        <!-- Sección 8: Innovación y Adaptación -->
+        <section id="seccion8" class="seccion">
+            <div class="contenido-seccion">
+                <h2>Innovación y Adaptación al Cambio</h2>
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Innovación y adaptación">
+                <p>En un mundo en constante cambio, la capacidad de innovar y adaptarse es crucial para el éxito empresarial. Aprende a identificar nuevas oportunidades y pivotar cuando sea necesario.</p>
+                <p>Mantente a la vanguardia de las tendencias de tu industria y anticipa los cambios del mercado. <a href="https://www.ideou.com/blogs/inspiration/what-is-design-thinking" target="_blank">Explora metodologías de innovación</a>.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página con ubicación -->
+    <footer>
+        <div class="ubicacion">
+            <h3>Nuestra Ubicación</h3>
+            <div class="mapa">
+                <!-- Aquí puedes reemplazar la imagen por tu ubicación real -->
+                <img src="MAPS.jpg" alt="Ubicación de la empresa">
+                <p>Centro de Emprendimiento - Ciudad de el Ing Carlos Vargas Moreno</p>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; Proximamente en  2026 nuevos cursos online </p>
+        </div>
+    </footer>
+
+    <!-- Modales -->
+    <div id="modal-contacto" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar">&times;</span>
+            <h2>Información de Contacto</h2>
+            <p><strong>Teléfono:</strong> +52 786-111-22-05</p>
+            <p><strong>Email:</strong> vargasmorenocarlosaxel181@gmail.com</p>
+            <p><strong>Dirección:</strong> Av. Miguel Hidalgo Tzinztzingareo - Michoacán</p>
+        </div>
+    </div>
+
+    <div id="modal-curso" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar">&times;</span>
+            <h2>Curso Premium de Emprendimiento</h2>
+            <p>Inscríbete a nuestro curso exclusivo y acelera tu camino al éxito empresarial.</p>
+            <p><strong>Inversión:</strong> $4000 al mes</p>
+            <ul>
+                <li>Mentoría personalizada</li>
+                <li>Acceso a recursos exclusivos</li>
+                <li>Red de contactos con emprendedores</li>
+                <li>Sesiones en vivo con expertos</li>
+            </ul>
+            <button class="btn-inscribirse">Inscribirse Ahora</button>
+        </div>
+    </div>
+
+    <div id="modal-creador" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar">&times;</span>
+            <h2>Sobre el Creador</h2>
+            <p>Esta página fue creada por Carlos Axel Vargas Moreno, un emprendedor apasionado con más de 10 años de experiencia en el desarrollo de negocios exitosos.</p>
+            <p>Mi misión es compartir conocimientos y herramientas que ayuden a otros emprendedores a alcanzar sus metas empresariales.</p>
+            <p>¡Conectemos! Sígueme en mis redes sociales para más contenido sobre emprendimiento.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
